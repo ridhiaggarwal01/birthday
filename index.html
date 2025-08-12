@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="bgCanvas"></canvas>
+    
+    <section class="envelope-section">
+        <div class="envelope" onclick="openEnvelope()">
+            <div class="flap"></div>
+            <div class="letter">💌 Click to Open</div>
+        </div>
+    </section>
+
+    <section class="photo-section hidden">
+        <img id="photo" src="photo1.jpg" alt="Romantic Photo">
+    </section>
+
+    <section class="ending hidden">
+        <p id="typewriter"></p>
+        <a class="text-me" href="t.me/ridhiaggarwal" target="_blank">💬 Text Me</a>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
